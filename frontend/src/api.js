@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://localhost:5001/api';
+const API_URL = 'https://dienos-pietus-backend.onrender.com/api';
 
 // Sukuriame axios instance su default nustatymais
 const api = axios.create({
