@@ -1,0 +1,51 @@
+═══════════════════════════════════════════════════════════════
+   GREITAS PALEIDIMAS - Dienos Pietų Sistema
+═══════════════════════════════════════════════════════════════
+
+ŽINGSNIS 1: BACKEND PALEIDIMAS
+-------------------------------
+1. Atidarykite terminalą (CMD arba PowerShell)
+2. Eikite į backend aplanką:
+   cd kelias\iki\dienos-pietus-sistema\backend
+3. Įdiekite priklausomybes:
+   npm install
+4. Paleiskite serverį:
+   npm start
+
+✓ Turėtumėte matyti: "Serveris paleistas ant porto 5001"
+⚠ PALIKITE ŠĮ TERMINALĄ ATIDARYTĄ!
+
+
+ŽINGSNIS 2: FRONTEND PALEIDIMAS
+--------------------------------
+1. Atidarykite NAUJĄ terminalą
+2. Eikite į frontend aplanką:
+   cd kelias\iki\dienos-pietus-sistema\frontend
+3. Įdiekite priklausomybes:
+   npm install
+4. Paleiskite aplikaciją:
+   npm start
+
+✓ Automatiškai atsidarys naršyklė: http://localhost:3000
+
+
+ŽINGSNIS 3: PRISIJUNGIMAS
+--------------------------
+Admin vartotojas:
+  - Vardas: admin
+  - Slaptažodis: admin123
+
+Paprastas vartotojas:
+  - Vardas: vartotojas
+  - Slaptažodis: test123
+
+
+SVARBU:
+-------
+- Backend: http://localhost:5001
+- Frontend: http://localhost:3000
+
+
+
+
+═══════════════════════════════════════════════════════════════
